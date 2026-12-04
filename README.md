@@ -1,4 +1,4 @@
-# https://github.com/prathamravi1215-png/cse103-lab-LAB3 : Git workflows, API interaction, and Markdown documentation
+# - [CSE103 Lab — LAB 3](https://github.com/prathamravi1215-png/cse103-lab-LAB3): Git workflows, API interaction, and Markdown documentation
 
 ![Last Commit](https://img.shields.io/github/last-commit/prathamravi1215-png/cse103-lab-LAB3)
 ![Language](https://img.shields.io/badge/language-Python-blue)
