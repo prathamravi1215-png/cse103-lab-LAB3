@@ -1,5 +1,4 @@
 # [CSE103 Lab — LAB 3](https://github.com/prathamravi1215-png/cse103-lab-LAB3): Git workflows, API interaction, and Markdown documentation
-
 Email : prathamravi1215@gmail.com
 ![Last Commit](https://img.shields.io/github/last-commit/prathamravi1215-png/cse103-lab-LAB3)
 ![Language](https://img.shields.io/badge/language-Python-blue)
@@ -13,11 +12,17 @@ This repository contains lab work for **LAB 3** of the Computer Fundamentals & C
 
 ```
 cse103-lab-LAB3/
-+-- README.md        # Project documentation (this file)
-+-- CHANGELOG.md     # Version history
-+-- main.py          # Primary Python script
-+-- .gitignore       # Files excluded from Git tracking
-+-- MARKDOWN_GUIDE.md   # Markdown reference
++-- README.md             # Project documentation (this file)
++-- CHANGELOG.md          # Version history
++-- .gitignore            # Files excluded from Git tracking
++-- MARKDOWN_GUIDE.md     # Markdown reference
++-- my_resume_v1.pdf      # Resume (version 1)
++-- src/
+|   +-- main.py           # Primary Python script
++-- tests/
+|   +-- test_main.py      # Placeholder for unit tests
++-- docs/
+    +-- setup.md          # Setup guide
 ```
 
 ## Skills Demonstrated
@@ -35,7 +40,7 @@ cse103-lab-LAB3/
 ```bash
 git clone https://github.com/prathamravi1215-png/cse103-lab-LAB3.git
 cd cse103-lab-LAB3
-python3 main.py
+python3 src/main.py
 ```
 
 ## Key Learning Outcomes
