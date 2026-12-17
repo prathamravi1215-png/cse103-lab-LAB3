@@ -1,4 +1,3 @@
 __pycache__/
 *.pyc
 .env
-+-- MARKDOWN_GUIDE.md   # Markdown reference
