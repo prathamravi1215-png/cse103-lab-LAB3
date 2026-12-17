@@ -17,6 +17,7 @@ cse103-lab-LAB3/
 +-- CHANGELOG.md     # Version history
 +-- main.py          # Primary Python script
 +-- .gitignore       # Files excluded from Git tracking
++-- MARKDOWN_GUIDE.md   # Markdown reference
 ```
 
 ## Skills Demonstrated
